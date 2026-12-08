@@ -1,3 +1,12 @@
+> **Archived on 2026-12-08.** This repository is read-only. The shared agent
+> workflow moved into the
+> [`rstsr`](https://github.com/RESTGroup/rstsr/tree/main/rstsr-agents) repository
+> at `rstsr-agents/`; its history was imported there with `git subtree`. Open
+> issues and make changes in `rstsr`.
+>
+> The instructions below are kept for historical reference and no longer
+> describe the current setup.
+
 # rstsr-agents
 
 Shared AI code-agent workflow for the RSTSR ecosystem: one repository holding the
